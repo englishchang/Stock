@@ -1,6 +1,6 @@
 {
   "date": "2026/11/27",
-  "fetched_at": "2026/11/29 13:29",
+  "fetched_at": "2026/11/30 14:01",
   "tx": {
     "dealer": -3566,
     "trust": 104355,
@@ -36,51 +36,51 @@
     "overall": 62
   },
   "taiex": {
-    "close": 39308.08,
-    "change": 156.27,
-    "change_pct": 0.4,
-    "date": "2026/11/27"
+    "close": 41119.55,
+    "change": 1811.47,
+    "change_pct": 4.61,
+    "date": "2026/11/30"
   },
   "crypto": {
-    "fetched_at": "2026/11/29 13:29",
+    "fetched_at": "2026/11/30 14:01",
     "fear_greed": {
-      "value": 11,
+      "value": 19,
       "label": "Extreme Fear"
     },
-    "btc_dominance": 57.76,
+    "btc_dominance": 58.6,
     "data": {
       "BTCUSDT": {
         "symbol": "BTCUSDT",
-        "price": 59420,
-        "change_24h": -0.62,
-        "change_7d": 0.37,
+        "price": 60062,
+        "change_24h": 0.84,
+        "change_7d": -2.51,
         "fear_greed": {
-          "value": 11,
+          "value": 19,
           "label": "Extreme Fear"
         },
-        "btc_dominance": 57.76,
+        "btc_dominance": 58.6,
         "scores": {
-          "fear_greed": 11,
+          "fear_greed": 19,
           "momentum": 50,
           "btc_dom": 45,
-          "overall": 29
+          "overall": 33
         }
       },
       "DOGEUSDT": {
         "symbol": "DOGEUSDT",
-        "price": 0.056402,
-        "change_24h": -1.09,
-        "change_7d": 4.08,
+        "price": 0.057602,
+        "change_24h": 1.69,
+        "change_7d": 3.42,
         "fear_greed": {
-          "value": 11,
+          "value": 19,
           "label": "Extreme Fear"
         },
-        "btc_dominance": 57.76,
+        "btc_dominance": 58.6,
         "scores": {
-          "fear_greed": 11,
+          "fear_greed": 19,
           "momentum": 55,
           "btc_dom": 45,
-          "overall": 30
+          "overall": 34
         }
       }
     }
@@ -94,6 +94,6 @@
     "stock_count": 1304,
     "etf_count": 8,
     "score": 2,
-    "fetched_at": "2026/11/29 13:29"
+    "fetched_at": "2026/11/30 14:01"
   }
 }
