@@ -1,6 +1,6 @@
 {
   "date": "2026/12/02",
-  "fetched_at": "2026/12/04 20:52",
+  "fetched_at": "2026/12/05 13:55",
   "tx": {
     "dealer": -4141,
     "trust": 104449,
@@ -42,59 +42,59 @@
     "date": "2026/12/03"
   },
   "crypto": {
-    "fetched_at": "2026/12/04 20:52",
+    "fetched_at": "2026/12/05 13:55",
     "fear_greed": {
-      "value": 6,
+      "value": 9,
       "label": "Extreme Fear"
     },
-    "btc_dominance": 55.36,
+    "btc_dominance": 53.24,
     "data": {
       "BTCUSDT": {
         "symbol": "BTCUSDT",
-        "price": 52086,
-        "change_24h": 1.66,
-        "change_7d": -15.43,
+        "price": 44306,
+        "change_24h": -14.17,
+        "change_7d": -25.98,
         "fear_greed": {
-          "value": 6,
+          "value": 9,
           "label": "Extreme Fear"
         },
-        "btc_dominance": 55.36,
+        "btc_dominance": 53.24,
         "scores": {
-          "fear_greed": 6,
-          "momentum": 32,
-          "btc_dom": 45,
-          "overall": 23
+          "fear_greed": 9,
+          "momentum": 22,
+          "btc_dom": 52,
+          "overall": 24
         }
       },
       "DOGEUSDT": {
         "symbol": "DOGEUSDT",
-        "price": 0.05592,
-        "change_24h": 4.66,
-        "change_7d": -4.95,
+        "price": 0.04626545,
+        "change_24h": -16.45,
+        "change_7d": -19.23,
         "fear_greed": {
-          "value": 6,
+          "value": 9,
           "label": "Extreme Fear"
         },
-        "btc_dominance": 55.36,
+        "btc_dominance": 53.24,
         "scores": {
-          "fear_greed": 6,
-          "momentum": 40,
-          "btc_dom": 45,
-          "overall": 24
+          "fear_greed": 9,
+          "momentum": 32,
+          "btc_dom": 52,
+          "overall": 26
         }
       }
     }
   },
   "margin": {
-    "total_margin_bn": 85.95,
-    "total_short_k": 206446,
-    "ex_etf_margin_bn": 85.32,
-    "ex_etf_short_k": 205589,
-    "short_margin_ratio": 24.0962,
+    "total_margin_bn": 84.8,
+    "total_short_k": 211508,
+    "ex_etf_margin_bn": 84.18,
+    "ex_etf_short_k": 210629,
+    "short_margin_ratio": 25.0213,
     "stock_count": 1307,
     "etf_count": 8,
     "score": 2,
-    "fetched_at": "2026/12/04 20:52"
+    "fetched_at": "2026/12/05 13:55"
   },
   "fetch_error": "Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)"
 }
