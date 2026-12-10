@@ -1,81 +1,81 @@
 {
-  "date": "2026/12/08",
-  "fetched_at": "2026/12/09 17:31",
+  "date": "2026/12/09",
+  "fetched_at": "2026/12/10 20:52",
   "tx": {
-    "dealer": -1790,
-    "trust": 96981,
-    "foreign": -97085,
-    "total": -1894
+    "dealer": -1693,
+    "trust": 96888,
+    "foreign": -97463,
+    "total": -2268
   },
   "mtx": {
-    "dealer": 656,
-    "trust": -43,
-    "foreign": 3678,
-    "total": 4291
+    "dealer": 782,
+    "trust": -46,
+    "foreign": 4884,
+    "total": 5620
   },
   "tmf": {
-    "dealer": -41823,
+    "dealer": -43629,
     "trust": 0,
-    "foreign": 12995,
-    "total": -28828
+    "foreign": 12108,
+    "total": -31521
   },
   "options": {
-    "foreign_call": 45873,
-    "foreign_put": 23284,
-    "dealer_call": 49985,
-    "dealer_put": 21256,
+    "foreign_call": 34336,
+    "foreign_put": 17351,
+    "dealer_call": 38282,
+    "dealer_put": 16229,
     "trust_call": 13,
     "trust_put": 160,
-    "opt_date": "2026/12/08"
+    "opt_date": "2026/12/09"
   },
   "scores": {
     "tx": 51,
-    "mtx": 46,
-    "tmf": 55,
+    "mtx": 44,
+    "tmf": 56,
     "pc": 73,
     "overall": 59
   },
   "taiex": {
-    "close": 38633.29,
-    "change": -343.52,
-    "change_pct": -0.88,
-    "date": "2026/12/09"
+    "close": 38880.12,
+    "change": 246.83,
+    "change_pct": 0.64,
+    "date": "2026/12/10"
   },
   "crypto": {
-    "fetched_at": "2026/12/09 17:30",
+    "fetched_at": "2026/12/10 20:52",
     "fear_greed": {
       "value": 5,
       "label": "Extreme Fear"
     },
-    "btc_dominance": 55.68,
+    "btc_dominance": 55.42,
     "data": {
       "BTCUSDT": {
         "symbol": "BTCUSDT",
-        "price": 48249,
-        "change_24h": 0.71,
-        "change_7d": -19.7,
+        "price": 48229,
+        "change_24h": -2.8,
+        "change_7d": -8.01,
         "fear_greed": {
           "value": 5,
           "label": "Extreme Fear"
         },
-        "btc_dominance": 55.68,
+        "btc_dominance": 55.42,
         "scores": {
           "fear_greed": 5,
-          "momentum": 32,
+          "momentum": 40,
           "btc_dom": 45,
-          "overall": 22
+          "overall": 24
         }
       },
       "DOGEUSDT": {
         "symbol": "DOGEUSDT",
-        "price": 0.04848544,
-        "change_24h": -1.52,
-        "change_7d": -18.55,
+        "price": 0.04836992,
+        "change_24h": -2.36,
+        "change_7d": -10.23,
         "fear_greed": {
           "value": 5,
           "label": "Extreme Fear"
         },
-        "btc_dominance": 55.68,
+        "btc_dominance": 55.42,
         "scores": {
           "fear_greed": 5,
           "momentum": 32,
@@ -86,14 +86,14 @@
     }
   },
   "margin": {
-    "total_margin_bn": 84.85,
-    "total_short_k": 187338,
-    "ex_etf_margin_bn": 84.21,
-    "ex_etf_short_k": 186430,
-    "short_margin_ratio": 22.1387,
-    "stock_count": 1309,
+    "total_margin_bn": 85.06,
+    "total_short_k": 187298,
+    "ex_etf_margin_bn": 84.4,
+    "ex_etf_short_k": 186332,
+    "short_margin_ratio": 22.0773,
+    "stock_count": 1312,
     "etf_count": 8,
     "score": 2,
-    "fetched_at": "2026/12/09 17:30"
+    "fetched_at": "2026/12/10 20:52"
   }
 }
