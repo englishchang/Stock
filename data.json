@@ -1,6 +1,6 @@
 {
   "date": "2026/12/24",
-  "fetched_at": "2026/12/27 12:12",
+  "fetched_at": "2026/12/28 12:40",
   "tx": {
     "dealer": -2671,
     "trust": 98617,
@@ -36,51 +36,51 @@
     "overall": 61
   },
   "taiex": {
-    "close": 38040.02,
-    "change": 768.89,
-    "change_pct": 2.06,
-    "date": "2026/12/24"
+    "close": 38008.07,
+    "change": -31.95,
+    "change_pct": -0.08,
+    "date": "2026/12/28"
   },
   "crypto": {
-    "fetched_at": "2026/12/27 12:11",
+    "fetched_at": "2026/12/28 12:40",
     "fear_greed": {
-      "value": 16,
+      "value": 13,
       "label": "Extreme Fear"
     },
-    "btc_dominance": 55.34,
+    "btc_dominance": 55.08,
     "data": {
       "BTCUSDT": {
         "symbol": "BTCUSDT",
-        "price": 49344,
-        "change_24h": 0.92,
-        "change_7d": 6.22,
+        "price": 48298,
+        "change_24h": -1.86,
+        "change_7d": 6.04,
         "fear_greed": {
-          "value": 16,
+          "value": 13,
           "label": "Extreme Fear"
         },
-        "btc_dominance": 55.34,
+        "btc_dominance": 55.08,
         "scores": {
-          "fear_greed": 16,
+          "fear_greed": 13,
           "momentum": 55,
           "btc_dom": 45,
-          "overall": 32
+          "overall": 31
         }
       },
       "DOGEUSDT": {
         "symbol": "DOGEUSDT",
-        "price": 0.04852561,
-        "change_24h": -1.31,
-        "change_7d": -1.66,
+        "price": 0.04741579,
+        "change_24h": -2.1,
+        "change_7d": -1.42,
         "fear_greed": {
-          "value": 16,
+          "value": 13,
           "label": "Extreme Fear"
         },
-        "btc_dominance": 55.34,
+        "btc_dominance": 55.08,
         "scores": {
-          "fear_greed": 16,
+          "fear_greed": 13,
           "momentum": 50,
           "btc_dom": 45,
-          "overall": 32
+          "overall": 30
         }
       }
     }
@@ -94,6 +94,6 @@
     "stock_count": 1313,
     "etf_count": 8,
     "score": 2,
-    "fetched_at": "2026/12/27 12:12"
+    "fetched_at": "2026/12/28 12:40"
   }
 }
