@@ -1,6 +1,6 @@
 {
   "date": "2026/12/30",
-  "fetched_at": "2027/01/01 13:16",
+  "fetched_at": "2027/01/02 12:46",
   "tx": {
     "dealer": -3416,
     "trust": 100671,
@@ -42,45 +42,45 @@
     "date": "2026/12/31"
   },
   "crypto": {
-    "fetched_at": "2027/01/01 13:16",
+    "fetched_at": "2027/01/02 12:46",
     "fear_greed": {
-      "value": 19,
+      "value": 12,
       "label": "Extreme Fear"
     },
-    "btc_dominance": 54.39,
+    "btc_dominance": 53.75,
     "data": {
       "BTCUSDT": {
         "symbol": "BTCUSDT",
-        "price": 49154,
-        "change_24h": -4.07,
-        "change_7d": -0.35,
+        "price": 46994,
+        "change_24h": -4.3,
+        "change_7d": -4.06,
         "fear_greed": {
-          "value": 19,
+          "value": 12,
           "label": "Extreme Fear"
         },
-        "btc_dominance": 54.39,
+        "btc_dominance": 53.75,
         "scores": {
-          "fear_greed": 19,
-          "momentum": 50,
+          "fear_greed": 12,
+          "momentum": 40,
           "btc_dom": 52,
-          "overall": 35
+          "overall": 30
         }
       },
       "DOGEUSDT": {
         "symbol": "DOGEUSDT",
-        "price": 0.04606744,
-        "change_24h": -4.16,
-        "change_7d": -7.9,
+        "price": 0.04373682,
+        "change_24h": -4.75,
+        "change_7d": -11.22,
         "fear_greed": {
-          "value": 19,
+          "value": 12,
           "label": "Extreme Fear"
         },
-        "btc_dominance": 54.39,
+        "btc_dominance": 53.75,
         "scores": {
-          "fear_greed": 19,
-          "momentum": 40,
+          "fear_greed": 12,
+          "momentum": 32,
           "btc_dom": 52,
-          "overall": 33
+          "overall": 28
         }
       }
     }
@@ -94,7 +94,7 @@
     "stock_count": 1312,
     "etf_count": 8,
     "score": 2,
-    "fetched_at": "2027/01/01 13:16"
+    "fetched_at": "2027/01/02 12:46"
   },
   "fetch_error": "HTTP Error 403: Forbidden"
 }
